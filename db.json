@@ -1,0 +1,43 @@
+{
+  "products": [
+    {
+      "id": 101,
+      "name": "Espresso",
+      "description": "Strong coffee shot",
+      "category": "Drinks",
+      "price": 2.5,
+      "quantity": 20,
+      "reorder": 5
+    },
+    {
+      "id": 102,
+      "name": "Cappuccino",
+      "description": "Coffee with milk foam",
+      "category": "Drinks",
+      "price": 3.0,
+      "quantity": 12,
+      "reorder": 5
+    },
+    {
+      "id": 103,
+      "name": "Blueberry Muffin",
+      "description": "Fresh muffin",
+      "category": "Bakery",
+      "price": 1.8,
+      "quantity": 4,
+      "reorder": 5
+    }
+  ],
+  "transactions": [
+    {
+      "id": 1,
+      "productId": 101,
+      "amount": 25
+    },
+    {
+      "id": 2,
+      "productId": 103,
+      "amount": 10
+    }
+  ]
+}

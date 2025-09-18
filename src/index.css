@@ -1,0 +1,14 @@
+body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#f6f8fa;}
+.app{display:flex;min-height:100vh;}
+.sidebar{width:220px;background:#243447;color:#fff;padding:20px;box-sizing:border-box;}
+.sidebar h2{margin:0 0 10px 0;}
+.sidebar nav button{display:block;width:100%;padding:8px;margin:6px 0;border:none;background:transparent;color:#fff;text-align:left;cursor:pointer;border-radius:6px;}
+.sidebar nav button.active{background:#fff2;color:#000;}
+.main{flex:1;padding:20px;}
+.card{background:#fff;padding:16px;border-radius:8px;box-shadow:0 1px 4px rgba(0,0,0,0.06);margin-bottom:16px;}
+.cards{display:flex;gap:12px;margin:12px 0;}
+.card-small{background:#f0f4f7;padding:10px;border-radius:6px;}
+.form-inline input{margin-right:8px;padding:8px;}
+.products-table{width:100%;border-collapse:collapse;margin-top:12px;}
+.products-table th, .products-table td{padding:8px;border-bottom:1px solid #eee;text-align:left;}
+.footer{margin-top:12px;color:#666;text-align:center;font-size:14px;}
